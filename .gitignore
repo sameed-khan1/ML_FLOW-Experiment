@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# MLflow tracking directory
+mlruns/
+mlflow.db
+
+# Virtual environment
+env/
+venv/
+.env
+
+# MacOS files
+.DS_Store
+
+# Temporary plot files
+*.png
